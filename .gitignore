@@ -1,0 +1,22 @@
+.vercel
+
+# --- baseline (server reorganization 2026-11-27) ---
+.env*
+!.env.example
+*.local
+.senha*
+*.pem
+*.key
+*.pfx
+*.p12
+.vercel/
+node_modules/
+.next/
+dist/
+build/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.log
+_shots/
